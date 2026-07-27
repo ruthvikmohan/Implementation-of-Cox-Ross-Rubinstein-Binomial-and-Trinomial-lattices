@@ -7,10 +7,10 @@ A production-grade options pricing, hedging, and risk-analytics framework engine
 
 ### 1. Arbitrage Boundary Analytics & Put-Call Parity (`Step 1`)
 * **European Parity System:** Proves and evaluates the standard zero-arbitrage forward replication link:
-  \[C_0 + K e^{-rT} = P_0 + S_0\]
+  $\[C_0 + K e^{-rT} = P_0 + S_0\]$
 * **Algebraic Re-Formulations:** Implements exact solver functions mapping target legs against market parameters:
-  * Call Isolation: \(C_0 = P_0 + S_0 - K e^{-rT}\)
-  * Put Isolation: \(P_0 = C_0 + K e^{-rT} - S_0\)
+  * Call Isolation: $\(C_0 = P_0 + S_0 - K e^{-rT}\)$
+  * Put Isolation: $\(P_0 = C_0 + K e^{-rT} - S_0\)$
 * **American Early-Exercise Boundaries:** Deconstructs mathematically why standard Put-Call Parity fails as an equality for American-style options due to early exercise optionality, translating it into strict inequality bounds
 
 ### 2. Multi-Period Cox-Ross-Rubinstein Lattice Architectures (`Team A & B`)
